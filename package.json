@@ -1,0 +1,10 @@
+{
+  "name": "tg-to-vk-reposter",
+  "version": "1.0.0",
+  "main": "api/telegram.js",
+  "type": "module",
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "form-data": "^4.0.0"
+  }
+}
